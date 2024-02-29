@@ -15,7 +15,7 @@ export default {
 };
 ```
 
-### Divblox API Key (dxApiKey)
+### Divblox API Key
 
 This is obtained from a project registered on [Divblox.app](https://web.divblox.app/). 
 
