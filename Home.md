@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 This repository consists of a set of CLI tools to seamlessly integrate divblox.app functionality into your project code base. 
 
