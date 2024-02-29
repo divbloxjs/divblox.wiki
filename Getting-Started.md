@@ -3,13 +3,9 @@ You can create one in a empty folder using `npm init -y`, or continue in an exis
 
 NOTE: Your project needs to be using ESM imports. Check that your package.json include the property `"type": "module"`
 
-# Divblox
+**Installation**: `$ npm i -D divblox`
 
-Installation: `$ npm i -D divblox`
-
-Usage: `$ npx divblox -h`
-
-The Divblox CLI that provides access to all of Divblox's features
+**Usage**: `$ npx divblox -h`
 
 ## Divblox Init
 
