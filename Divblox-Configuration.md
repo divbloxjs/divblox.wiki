@@ -15,7 +15,7 @@ export default {
 };
 ```
 
-### DxApiKey
+### Divblox API Key (dxApiKey)
 
 This is obtained from a project registered on [Divblox.app](https://web.divblox.app/). 
 
@@ -30,18 +30,18 @@ More operations will become available as further integration with the platform i
 The current environment of your project. 
 
 
-### DataModelPath 
+### Data Model Path 
 
 The path to your project's data model. This is the data model that will be read when synchronising your database, as well as the on that will be used when pushing/pulling to the web data modeller on [Divblox](https://web.divblox.app/)
 
-### DatabaseConfigPath 
+### Database Config Path 
 
 The path to your project's Divblox database configuration file. This can be left in the project, or completely overwritten by ENV variables. Refer to the generated file for ENV variable naming conventions.
 
-### DatabaseCaseImplementation
+### Database Case Implementation
 
 The case with which to synchronize the database. Supported options are `snakecase|camelcase|pascalcase`
 
-### OrmImplementation
+### Orm Implementation
 
 The ORM you would like to use for this project. Currently only Prisma is supported.
