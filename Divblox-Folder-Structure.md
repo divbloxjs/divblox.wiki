@@ -1,4 +1,28 @@
 Upon successfully running `npx divblox -i` you will have a divblox folder looking like this:
 
-
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/e418f273-00c2-44ae-b54e-4a0aa49e0683)
+
+### config Folder
+
+This folder contains the `database.config.js` as well as your project's `data-model.json` file
+
+The Database configuration file stores the credentials needed to connect to your configured database. Each of the sensitive fields can be overwritten by node ENV variables.
+
+```js
+// This file is specific to the environment you are deploying to
+export default {
+    // The Divblox data modeller uses the concept of modules that allows you
+    // to create tables grouped into different schemas on the same database server
+    modules: [{ moduleName: "main", schemaName: "dxdatabase" }],
+    host: "localhost", // overwritten by DB_HOST
+    user: "dxuser", // overwritten by DB_USER
+    password: "secret", // overwritten by DB_PASSWORD
+    port: 3311, // overwritten by DB_PORT
+    ssl: false, // overwritten by DB_SSL
+};
+```
+
+The data model will be empty upon initial load - and should be built using Divblox [Data Design](https://web.divblox.app/#/data-design)
+
+
+
