@@ -1,1 +1,11 @@
-Welcome to the divblox wiki!
+## Introduction
+
+This repository consists of a set of CLI tools to seamlessly integrate divblox.app functionality into your project code base. 
+
+The current set of functionality includes 
+* Pushing and pulling a data model from divblox.app
+* Synchronising a database with your data model
+* Generating ORM classes to interact with the database (currently only prisma)
+
+
+
