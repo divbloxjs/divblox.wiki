@@ -2,7 +2,7 @@ Upon successfully running `npx divblox -i` you will have a divblox folder lookin
 
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/e418f273-00c2-44ae-b54e-4a0aa49e0683)
 
-### config Folder
+### Configuration Folder
 
 This folder contains the `database.config.js` as well as your project's `data-model.json` file
 
@@ -24,5 +24,16 @@ export default {
 
 The data model will be empty upon initial load - and should be built using Divblox [Data Design](https://web.divblox.app/#/data-design)
 
+### Templates folder
+
+> WIP! 
+
+The templates folder will house all the templates needed for generation of functional data-driven UI components based on your data model.
+
+### Generated folder
+
+> WIP!
+
+The generated folder will house all your data-driven generated components - available through your application
 
 
