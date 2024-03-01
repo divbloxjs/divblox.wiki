@@ -113,6 +113,15 @@ You can also add relationships between your tables:
 
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/4a0a8756-cd34-43a7-9716-6a9ddadb9e36)
 
+
+```js
+"assignedTeam": {
+    "relationships": {
+        "team": ["teamId"],
+        "assignedProjectRole": ["assignedProjectRoleId"]
+    }
+},
+```
 You can also configure indexes on the entities:
 
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/ac84a253-ae63-4d5d-95af-c91e24c9ac61)
