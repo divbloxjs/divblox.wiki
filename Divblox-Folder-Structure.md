@@ -8,7 +8,8 @@ This folder contains the `database.config.js` as well as your project's `datamod
 
 The Database configuration file stores the credentials needed to connect to your configured database. Each of the sensitive fields can be overwritten by node ENV variables.
 
-```js, database.config.js
+__database.config.js__
+```js
 // This file is specific to the environment you are deploying to
 export default {
     // The Divblox data modeller uses the concept of modules that allows you
