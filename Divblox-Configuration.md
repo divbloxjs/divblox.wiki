@@ -4,7 +4,7 @@ After running `npx divblox -i` a typical Divblox folder structure could look lik
 
 A Divblox project is configured by modifying the `dx.config.js` file which lives in the root of your project.
 
-```js dx.config.js
+```js, dx.config.js
 export default {
     dxApiKey: "some_super_secret_key", // Divblox API key used to access resources stored there
     environment: "local", // Current environment,
@@ -31,7 +31,7 @@ The current environment of a project. Useful for when needing to inform end-user
 
 ### Data Model Path 
 
-The path to the project's `data-model.json` file. This is the data model that will be read when synchronising the database. This wil also be used when pushing/pulling to the web data modeller on [Divblox](https://web.divblox.app/)
+The path to the project's `datamodel.json` file. This is the data model that will be read when synchronising the database. This wil also be used when pushing/pulling to the web data modeller on [Divblox.app](https://web.divblox.app/)
 
 ### Database Config Path 
 
