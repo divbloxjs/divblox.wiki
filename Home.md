@@ -3,7 +3,7 @@ Divblox is a command line interface (CLI) for nodeJS that seamlessly integrates 
 ### Divblox currently supports:
 * [[Integrating Divblox Data Models|Divblox Data Models]] into your local development environment
 * [[Synchronising an underlying database|Divblox Sync]] with your data model
-* [[Enabling 3rd party ORMs|ORM Generation]] (such as [prismaORM](https://www.prisma.io/)) to interact with the database
+* [[Enabling 3rd party ORMs|Supported 3rd Party ORMs]] (such as [prismaORM](https://www.prisma.io/)) to interact with the database
 
 [[Click here|Getting Started]] to get started.
 
