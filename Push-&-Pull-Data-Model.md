@@ -2,35 +2,6 @@
 
 This is useful for prototyping your data model visually, and then easily being able to synchronise your database using the generated configuration JSON file.
 
-
-Below is a table of all the supported configurations for entity attributes:
-
-
-
-|  Type   |  LengthOrValues example   | Nullable   | IsUnique    |
-| --- | --- | --- | --- |
-|   CHAR  |   1  |   [true/false]  |   [true/false]  |
-|   VARCHAR  |  250   |   [true/false]  |   [true/false]  |
-|   TEXT  |  N/A   |   [true/false]  |   [true/false]  |
-|   MEDIUMTEXT  |  N/A   |   [true/false]  |   [true/false]  |
-|   LONGTEXT  |   N/A  |   [true/false]  |   [true/false]  |
-|   ENUM  | "'IsActive', 'Suspended'"    |   [true/false]  |   [true/false]  |
-|   SET  |   N/A  |   [true/false]  |   [true/false]  |
-|   TINYINT  |  N/A   |   [true/false]  |   [true/false]  |
-|   MEDIUMINT  |   N/A  |   [true/false]  |   [true/false]  |
-|   DECIMAL  |   "10,0"  |   [true/false]  |   [true/false]  |
-|   FLOAT  |   N/A  |   [true/false]  |   [true/false]  |
-|   INT  |   N/A  |   [true/false]  |   [true/false]  |
-|   SMALLINT  |  N/A   |   [true/false]  |   [true/false]  |
-|   BIGINT  |   N/A  |   [true/false]  |   [true/false]  |
-|   DOUBLE  |   N/A  |   [true/false]  |   [true/false]  |
-|   DATE  |   N/A  |   [true/false]  |   [true/false]  |
-|   DATETIME  | N/A    |   [true/false]  |   [true/false]  |
-|   TIMESTAMP  |   N/A  |   [true/false]  |   [true/false]  |
-|   YEAR  |  N/A   |   [true/false]  |   [true/false]  |
-|   TIME  |  N/A   |   [true/false]  |   [true/false]  |
-|   JSON  |   N/A  |   [true/false]  |   [true/false]  |
-
 It converts the visual data model created in Divblox.app:
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/9c6b6e8e-9fbc-4fbe-b904-f72a15efe82c)
 
@@ -110,3 +81,32 @@ Into a JSON schema definition :
   }
 }
 ```
+
+Below is a table of all the supported configurations for entity attributes:
+
+|  Type   |  LengthOrValues example   | Nullable   | IsUnique    |
+| --- | --- | --- | --- |
+|   CHAR  |   1  |   [true/false]  |   [true/false]  |
+|   VARCHAR  |  250   |   [true/false]  |   [true/false]  |
+|   TEXT  |  N/A   |   [true/false]  |   [true/false]  |
+|   MEDIUMTEXT  |  N/A   |   [true/false]  |   [true/false]  |
+|   LONGTEXT  |   N/A  |   [true/false]  |   [true/false]  |
+|   ENUM  | "'IsActive', 'Suspended'"    |   [true/false]  |   [true/false]  |
+|   SET  |   N/A  |   [true/false]  |   [true/false]  |
+|   TINYINT  |  N/A   |   [true/false]  |   [true/false]  |
+|   MEDIUMINT  |   N/A  |   [true/false]  |   [true/false]  |
+|   DECIMAL  |   "10,0"  |   [true/false]  |   [true/false]  |
+|   FLOAT  |   N/A  |   [true/false]  |   [true/false]  |
+|   INT  |   N/A  |   [true/false]  |   [true/false]  |
+|   SMALLINT  |  N/A   |   [true/false]  |   [true/false]  |
+|   BIGINT  |   N/A  |   [true/false]  |   [true/false]  |
+|   DOUBLE  |   N/A  |   [true/false]  |   [true/false]  |
+|   DATE  |   N/A  |   [true/false]  |   [true/false]  |
+|   DATETIME  | N/A    |   [true/false]  |   [true/false]  |
+|   TIMESTAMP  |   N/A  |   [true/false]  |   [true/false]  |
+|   YEAR  |  N/A   |   [true/false]  |   [true/false]  |
+|   TIME  |  N/A   |   [true/false]  |   [true/false]  |
+|   JSON  |   N/A  |   [true/false]  |   [true/false]  |
+
+
+
