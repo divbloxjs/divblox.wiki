@@ -1,5 +1,8 @@
 - [[Home]]
 - [[Getting Started| Getting Started]]
+  - [[Divblox Sync|Getting-Started#Divblox-Init]]
   - [[Divblox Sync|Getting-Started#Divblox-Sync]]
+  - [[Divblox Sync|Getting-Started#Divblox-Data-Model]]
+  - [[Divblox Sync|Getting-Started#Divblox-Help]]
 - [[Divblox Sync]]
 - [[Heading|Divblox-Sync#]]
