@@ -4,6 +4,7 @@
   - [[Divblox Sync|Getting-Started#Divblox-Sync]]
   - [[Divblox Data Model|Getting-Started#Divblox-Data-Model]]
   - [[Divblox Help|Getting-Started#Divblox-Help]]
+- [[Divblox Data Models]]
 - [[Divblox Sync]]
 - [[3rd Party ORMs]]
 - [[Divblox Configuration]]
