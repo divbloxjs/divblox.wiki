@@ -1,3 +1,6 @@
+
+
+
 `npx divblox --datamodel push/pull` is used to retrieve or update your visual data model in divblox.app.
 
 This is useful for prototyping your data model visually, and then easily being able to synchronise your database using the generated configuration JSON file.
