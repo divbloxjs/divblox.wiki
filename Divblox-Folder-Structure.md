@@ -4,7 +4,9 @@ Upon successfully running `npx divblox -i` there will be a Divblox folder in the
 
 ### Configuration Folder
 
-This folder contains the `database.config.js` as well as your project's `datamodel.json` file
+This folder contains the files: 
+* `database.config.js`
+* `datamodel.json`
 
 The Database configuration file stores the credentials needed to connect to your configured database. Each of the sensitive fields can be overwritten by node ENV variables.
 
