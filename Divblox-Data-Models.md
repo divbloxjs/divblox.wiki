@@ -1,15 +1,18 @@
+Divblox allows you to create data models that visually represent the data structure of your project. These data models typically serve as the starting point for most data-driven software projects. The Divblox CLI enables the developer to interact with these data models in their local development environment.
 
+To access data model functionality through the Divblox CLI, run the following: `npx divblox --datamodel` or `npx divblox -dm`.
 
+`npx divblox -dm pull` retrieves a project's data model from the Divblox web environment.
 
-`npx divblox --datamodel push/pull` is used to retrieve or update your visual data model in divblox.app.
+`npx divblox -dm push` updates  a project's data model in the Divblox web environment.
 
-This is useful for prototyping your data model visually, and then easily being able to synchronise your database using the generated configuration JSON file.
+Pulling a data model converts it from its visual form in the Divblox web environment into a JSON schema definition. This definition is stored in your local project and then used by Divblox CLI.
 
-It converts the visual data model created in Divblox.app:
+Below is an example of a Divblox visual data model:
 
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/9c6b6e8e-9fbc-4fbe-b904-f72a15efe82c)
 
-Into a JSON schema definition :
+Below is a snippet of the above data model converted into a JSON schema definition:
 
 ```json
 {
@@ -86,6 +89,9 @@ Into a JSON schema definition :
   }
 }
 ```
+
+
+### Data Model Supported Configurations
 
 Below is a table of all the supported configurations for entity attributes:
 
