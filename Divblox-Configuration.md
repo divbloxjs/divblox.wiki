@@ -27,8 +27,7 @@ More operations will become available as further integration with the platform i
 
 ### Environment
 
-The current environment of your project. 
-
+The current environment of your project. Useful for when you want to inform user's of your app that they are in testing environments.
 
 ### Data Model Path 
 
