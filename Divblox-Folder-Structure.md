@@ -29,13 +29,13 @@ The `datamodel.json` file will be empty upon initial load - and should be create
 
 ### Templates folder
 
-> WIP! 
+> Under Development
 
 The templates folder will house all the templates needed for generation of functional data-driven UI components based on your data model.
 
 ### Generated folder
 
-> WIP!
+> Under Development
 
 The generated folder will house all your data-driven generated components - available through your application
 
