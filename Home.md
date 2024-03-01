@@ -14,7 +14,7 @@ In-depth information regarding Divblox configurations can be found [[here|Divblo
 
 ### Divblox Folder Structure
 
-More detailed information regarding all of the divblox files can be found [[here|Divblox Folder Structure]].
+More detailed information regarding all of the Divblox files can be found [[here|Divblox Folder Structure]].
 
 
 
