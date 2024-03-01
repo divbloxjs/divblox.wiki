@@ -6,6 +6,10 @@ To access data model functionality through the Divblox CLI, run the following: `
 
 `npx divblox -dm push` updates  a project's data model in the Divblox web environment.
 
+Both commands take an optional parameter that specifies an alternative data model to pull/push if needed. 
+
+`npx divblox -dm pull [data_model_guid]`
+
 Pulling a data model converts it from its visual form in the Divblox web environment into a JSON schema definition. This definition is stored in your local project and then used by Divblox CLI.
 
 Below is an example of a Divblox visual data model:
