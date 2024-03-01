@@ -122,11 +122,11 @@ Below is a table of all the supported configurations for entity attributes:
 
 ### Relationships
 
-You can also add relationships between your tables:
+The Divblox Data Modeller allows you to manage relationships between entities:
 
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/4a0a8756-cd34-43a7-9716-6a9ddadb9e36)
 
-This translates to the following section of the configuration object:
+This translates to the following section of the JSON schema:
 
 ```js
 "assignedTeam": {
@@ -139,7 +139,7 @@ This translates to the following section of the configuration object:
 
 ### Indexes
 
-You can also configure indexes on the entities:
+The Divblox Data Modeller allows you to manage indexes on entities:
 
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/ac84a253-ae63-4d5d-95af-c91e24c9ac61)
 
