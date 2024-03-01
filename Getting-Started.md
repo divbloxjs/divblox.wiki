@@ -1,36 +1,27 @@
-To get started, all you need is a nodeJS project with a `package.json` file. 
-You can create one in a empty folder using `npm init -y`, or continue in an existing project folder.
+To get started, A [nodeJS](https://nodejs.org/) project with a valid `package.json` file is required.
 
-NOTE: Your project needs to be using ESM imports. Check that your package.json include the property `"type": "module"`
+> [!NOTE] 
+> Your project needs to be using ESM imports. Check that your package.json includes the property `"type": "module"`
 
-**Installation**: `$ npm i -D divblox`
+**Installation**: `$ npm install divblox --save-dev`
 
-**Usage**: `$ npx divblox -h`
+**Usage**: `$ npx divblox --help`
 
 ## Divblox Init
 
 `npx divblox -i` or `npx divblox --init`
 
-Initializes your project with the necessary divblox folder and files. Also configures your chosen ORM. (Currently only prisma supported)
+Initializes your project with the default Divblox folders and files.
 
 ## Divblox Sync
 
 `npx divblox -s` or `npx divblox --sync`
 
-Synchronizes the provided data model with a given database server. 
-If a valid dxApiKey is provided - will retrieve the project's core data model and synchronize that.
-- Can provide a `accept-all` flag to accept all user prompts.
-- Can provide a`skip-pull` flag to NOT pull latest data model from divblox.app (even if dxApiKey exists)
+Synchronizes the provided data model with a configured database. [[Read More.|Divblox Sync]]
 
 ## Divblox Data Model
 
 `npx divblox -dm` or `npx divblox --datamodel`
-
-Used to sync local data model with cloud data model on divblox.app. Mandatory initial parameter required: `push|pull`.
-Will pull/push to the core data model by default.
-- Can provide an additional parameter to specify the GUID of any other data model.
-
-E.g. `npx divblox -dm pull fe25bb237234ae5e3775b1395eccf561`
 
 ## Divblox Version
 
