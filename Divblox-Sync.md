@@ -10,6 +10,7 @@ The Divblox Sync operation synchronizes the provided data model with a configure
 If a valid dxApiKey is provided within the [[Divblox configuration|Divblox Configuration]] (`dx.config.js`), Divblox will retrieve the project's core data model from the Divblox web environment before proceeding with synchronization.
 
 `npx divblox -s accept-all` will accept all user prompts automatically.
+
 `npx divblox -s skip-pull` will NOT pull the core data model from Divblox web environment before syncing.
 
 > [!NOTE]
