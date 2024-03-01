@@ -2,7 +2,7 @@ After running `npx divblox -i` a typical Divblox folder structure could look lik
 
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/8a82fe7d-5593-4dd0-8abb-1681131b687e)
 
-A Divblox project is configured by modifying the `dx.config.js` file. It lives in the root of your project and is the base configuration for how you will use the Divblox CLI. 
+A Divblox project is configured by modifying the `dx.config.js` file which lives in the root of your project and is the base configuration for how you will use the Divblox CLI. 
 
 ```js
 export default {
