@@ -143,7 +143,7 @@ The Divblox Data Modeller allows you to manage indexes on entities:
 
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/ac84a253-ae63-4d5d-95af-c91e24c9ac61)
 
-The available index options are shown below:
+Available index options are shown below:
 
 ```js
     const expectedIndexDefinition = {
