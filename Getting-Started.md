@@ -25,12 +25,6 @@ Synchronizes the provided data model with a configured database. [[Read More.|Di
 
 Enables the developer to interact with Divblox data models in their local development environment.
 
-## Divblox Version
-
-`npx divblox -v` or `npx divblox --version`
-
-Returns the currently installed version of the Divblox CLI
-
 ## Divblox Help
 
 `npx divblox -h` or `npx divblox --help`
