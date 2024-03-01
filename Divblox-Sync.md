@@ -12,25 +12,25 @@ Divblox uses the `mysql2` nodeJS adapter to synchronise an underlying MYSQL data
 | --- | --- | --- | --- |
 |   CHAR  |   1  |   [true/false]  |   [true/false]  |
 |   VARCHAR  |  250   |   [true/false]  |   [true/false]  |
-|   TEXT  |     |   [true/false]  |   [true/false]  |
-|   MEDIUMTEXT  |     |   [true/false]  |   [true/false]  |
-|   LONGTEXT  |     |   [true/false]  |   [true/false]  |
+|   TEXT  |  N/A   |   [true/false]  |   [true/false]  |
+|   MEDIUMTEXT  |  N/A   |   [true/false]  |   [true/false]  |
+|   LONGTEXT  |   N/A  |   [true/false]  |   [true/false]  |
 |   ENUM  | "'IsActive', 'Suspended'"    |   [true/false]  |   [true/false]  |
-|   SET  |     |   [true/false]  |   [true/false]  |
-|   TINYINT  |     |   [true/false]  |   [true/false]  |
-|   MEDIUMINT  |     |   [true/false]  |   [true/false]  |
+|   SET  |   N/A  |   [true/false]  |   [true/false]  |
+|   TINYINT  |  N/A   |   [true/false]  |   [true/false]  |
+|   MEDIUMINT  |   N/A  |   [true/false]  |   [true/false]  |
 |   DECIMAL  |   "10,0"  |   [true/false]  |   [true/false]  |
-|   FLOAT  |     |   [true/false]  |   [true/false]  |
-|   INT  |     |   [true/false]  |   [true/false]  |
-|   SMALLINT  |     |   [true/false]  |   [true/false]  |
-|   BIGINT  |     |   [true/false]  |   [true/false]  |
-|   DOUBLE  |     |   [true/false]  |   [true/false]  |
-|   DATE  |     |   [true/false]  |   [true/false]  |
-|   DATETIME  |     |   [true/false]  |   [true/false]  |
-|   TIMESTAMP  |     |   [true/false]  |   [true/false]  |
-|   YEAR  |     |   [true/false]  |   [true/false]  |
-|   TIME  |     |   [true/false]  |   [true/false]  |
-|   JSON  |     |   [true/false]  |   [true/false]  |
+|   FLOAT  |   N/A  |   [true/false]  |   [true/false]  |
+|   INT  |   N/A  |   [true/false]  |   [true/false]  |
+|   SMALLINT  |  N/A   |   [true/false]  |   [true/false]  |
+|   BIGINT  |   N/A  |   [true/false]  |   [true/false]  |
+|   DOUBLE  |   N/A  |   [true/false]  |   [true/false]  |
+|   DATE  |   N/A  |   [true/false]  |   [true/false]  |
+|   DATETIME  | N/A    |   [true/false]  |   [true/false]  |
+|   TIMESTAMP  |   N/A  |   [true/false]  |   [true/false]  |
+|   YEAR  |  N/A   |   [true/false]  |   [true/false]  |
+|   TIME  |  N/A   |   [true/false]  |   [true/false]  |
+|   JSON  |   N/A  |   [true/false]  |   [true/false]  |
 
 It converts the visual data model created in Divblox.app:
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/9c6b6e8e-9fbc-4fbe-b904-f72a15efe82c)
