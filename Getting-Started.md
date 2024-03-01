@@ -23,6 +23,8 @@ Synchronizes the provided data model with a configured database. [[Read More.|Di
 
 `npx divblox -dm` or `npx divblox --datamodel`
 
+Enables the developer to interact with Divblox data models in their local development environment.
+
 ## Divblox Version
 
 `npx divblox -v` or `npx divblox --version`
