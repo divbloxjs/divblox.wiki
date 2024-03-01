@@ -1,3 +1,4 @@
-[[Getting Started| Getting Started]]
-[[Divblox Sync]]
-[[Heading|Divblox-Sync#]]
+- [[Home]]
+- [[Getting Started| Getting Started]]
+- [[Divblox Sync]]
+- [[Heading|Divblox-Sync#]]
