@@ -4,7 +4,8 @@ After running `npx divblox -i` a typical Divblox folder structure could look lik
 
 A Divblox project is configured by modifying the `dx.config.js` file which lives in the root of your project.
 
-```js, dx.config.js
+__dx.config.js__
+```js
 export default {
     dxApiKey: "some_super_secret_key", // Divblox API key used to access resources stored there
     environment: "local", // Current environment,
