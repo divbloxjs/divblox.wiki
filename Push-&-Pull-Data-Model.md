@@ -7,7 +7,7 @@ Below is a table of all the supported configurations for entity attributes:
 
 
 
-|  Type   |  LengthOrValues   | Nullable   | IsUnique    |
+|  Type   |  LengthOrValues example   | Nullable   | IsUnique    |
 | --- | --- | --- | --- |
 |   CHAR  |   1  |   [true/false]  |   [true/false]  |
 |   VARCHAR  |  250   |   [true/false]  |   [true/false]  |
