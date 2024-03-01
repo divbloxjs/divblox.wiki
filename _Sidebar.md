@@ -8,4 +8,3 @@
 - [[3rd Party ORMs]]
 - [[Divblox Configuration]]
 - [[Divblox Folder Structure]]
-- [[Heading|Divblox-Sync#]]
