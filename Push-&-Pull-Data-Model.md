@@ -3,9 +3,11 @@
 This is useful for prototyping your data model visually, and then easily being able to synchronise your database using the generated configuration JSON file.
 
 It converts the visual data model created in Divblox.app:
+
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/9c6b6e8e-9fbc-4fbe-b904-f72a15efe82c)
 
 Into a JSON schema definition :
+
 ```json
 {
   "team": {
@@ -109,10 +111,13 @@ Below is a table of all the supported configurations for entity attributes:
 |   JSON  |   N/A  |   [true/false]  |   [true/false]  |
 
 
+### Relationships
+
 You can also add relationships between your tables:
 
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/4a0a8756-cd34-43a7-9716-6a9ddadb9e36)
 
+This translates to the following section of the configuration object:
 
 ```js
 "assignedTeam": {
@@ -122,10 +127,14 @@ You can also add relationships between your tables:
     }
 },
 ```
+
+### Indexes
+
 You can also configure indexes on the entities:
 
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/ac84a253-ae63-4d5d-95af-c91e24c9ac61)
 
+The available index options are shown below:
 
 ```js
     const expectedIndexDefinition = {
