@@ -17,7 +17,7 @@ export default {
 
 ### Divblox API Key
 
-This is obtained from a project registered on [Divblox.app](https://web.divblox.app/). 
+Connects your local development environment to the Divblox web environment. This is obtained from a project registered on the [Divblox](https://web.divblox.app/) web environment. 
 
 The API key have the following permissions:
 * Push Data Model
