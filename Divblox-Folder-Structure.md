@@ -8,7 +8,7 @@ This folder contains the files:
 * `database.config.js`
 * `datamodel.json`
 
-The Database configuration file stores the credentials needed to connect to your configured database. Each of the sensitive fields can be overwritten by node ENV variables.
+The Database configuration file stores the credentials needed to connect to the configured database. Each of the sensitive fields can be overwritten by node ENV variables.
 
 __database.config.js__
 ```js
