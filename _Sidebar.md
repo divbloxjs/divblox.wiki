@@ -1,1 +1,1 @@
-[[One| Divblox Sync]]
+[[Getting Started| Getting Started]]
