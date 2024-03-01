@@ -8,7 +8,7 @@ If a valid dxApiKey is provided - will retrieve the project's core data model an
 
 Divblox uses the `mysql2` nodeJS adapter to synchronise an underlying MYSQL database. Currently - ONLY MYSQL databases are supported.
 
-|  Supp   |  LenghOrValues   | Nullable   | IsUnique    |
+|  Type   |  LenghOrValues   | Nullable   | IsUnique    |
 | --- | --- | --- | --- |
 |   CHAR  |   1  |   [true/false]  |   [true/false]  |
 |   VARCHAR  |  250   |   [true/false]  |   [true/false]  |
