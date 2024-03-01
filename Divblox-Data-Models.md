@@ -10,6 +10,8 @@ Both commands take an optional parameter that specifies an alternative data mode
 
 `npx divblox -dm pull [data_model_guid]`
 
+This guid can be retrieved from the web-based Divblox Data Modeller.
+
 Pulling a data model converts it from its visual form in the Divblox web environment into a JSON schema definition. This definition is stored in your local project and then used by Divblox CLI.
 
 Below is an example of a Divblox visual data model:
