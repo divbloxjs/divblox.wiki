@@ -8,10 +8,13 @@ Divblox is a command line interface (CLI) for nodeJS that seamlessly integrates 
 [[Click here|Getting Started]] to get started.
 
 
-### Documentation
-#### Divblox Configuration 
+### Divblox Configuration 
 
 In-depth information regarding Divblox configurations can be found [[here|Divblox Configuration]].
+
+### Divblox Folder Structure
+
+More detailed information regarding all of the divblox files can be found [[here|Divblox Folder Structure]]
 
 
 
