@@ -35,14 +35,14 @@ The path to the project's `data-model.json` file. This is the data model that wi
 
 ### Database Config Path 
 
-The path to the project's `database.config.js` file. This can be left in the project, or completely overwritten by ENV variables. Refer to the generated file for ENV variable naming conventions.
+The path to the project's `database.config.js` file. This configuration is used to specify connection settings for the database. Read more [[here|Divblox-Folder-Structure#configuration-folder]].
 
-This configuration is used to specify connection settings for the database. Read more [[here|Divblox-Folder-Structure#configuration-folder]]
+This can be completely overwritten by ENV variables.
 
 ### Database Case Implementation
 
-The case with which to synchronize the database. Supported options are `snakecase|camelcase|pascalcase`
+The casing with which to synchronize the database. Supported options are `snakecase|camelcase|pascalcase`
 
 ### Orm Implementation
 
-The ORM you would like to use for this project. Currently only Prisma is supported.
+The ORM to be used for this project. [[Read more|3rd Party ORMs]]
