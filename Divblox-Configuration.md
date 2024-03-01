@@ -17,7 +17,7 @@ export default {
 
 ### Divblox API Key
 
-This is obtained from a project registered on the [Divblox](https://web.divblox.app/) web environment.
+Connects a local development environment to the Divblox web environment. Obtained from a project registered on [Divblox.app](https://web.divblox.app/).
 
 The API key can have the following permissions:
 * Push Data Model
@@ -27,15 +27,15 @@ More operations will become available as further integration with the platform i
 
 ### Environment
 
-The current environment of your project. Useful for when you want to inform user's of your app that they are in testing environments.
+The current environment of a project. Useful for when needing to inform end-users that they are in testing environments.
 
 ### Data Model Path 
 
-The path to your project's data model. This is the data model that will be read when synchronising your database, as well as the on that will be used when pushing/pulling to the web data modeller on [Divblox](https://web.divblox.app/)
+The path to the project's `data-model.json` file. This is the data model that will be read when synchronising the database. This wil also be used when pushing/pulling to the web data modeller on [Divblox](https://web.divblox.app/)
 
 ### Database Config Path 
 
-The path to your project's Divblox database configuration file. This can be left in the project, or completely overwritten by ENV variables. Refer to the generated file for ENV variable naming conventions.
+The path to the project's `database.config.js` file. This can be left in the project, or completely overwritten by ENV variables. Refer to the generated file for ENV variable naming conventions.
 
 ### Database Case Implementation
 
