@@ -1,19 +1,19 @@
 # Introduction
 
-This repository consists of a set of command line interface (CLI) tools to seamlessly integrate [(Divblox)](web.divblox.app) divblox.app functionality into your project code base. 
+Divblox is a command line interface (CLI) for nodeJS that seamlessly integrates [Divblox](web.divblox.app) (divblox.app) functionality into your project code base. 
 
-### The current set of functionality includes: 
-* [[Pushing and pulling|Push & Pull Data Model]] a data model from divblox.app
-* [[Synchronising a database|Divblox Sync]] with your data model
-* [[Generating ORM classes|ORM Generation]] to interact with the database (currently only prisma)
+### Divblox currently supports:
+* [[Integrating Divblox data models|Push & Pull Data Model]] into your local development environment
+* [[Synchronising an underlying database|Divblox Sync]] with your data model
+* [[Enabling 3rd party ORMs|ORM Generation]] (such as [prismaORM](https://www.prisma.io/)) to interact with the database
 
-### Getting started 
+[[Click here|Getting Started]] to get started.
 
-Divblox is just a CLI tool you can install locally in your project. [[Click here|Getting Started]] to get started.
 
-### Divblox Configuration 
+### Documentation
+#### Divblox Configuration 
 
-You can look [[here|Divblox Configuration]] from in depth configuration options.
+In-depth information regarding Divblox configurations can be found [[here|Divblox Configuration]].
 
 
 
