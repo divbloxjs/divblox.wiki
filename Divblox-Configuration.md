@@ -37,6 +37,8 @@ The path to the project's `data-model.json` file. This is the data model that wi
 
 The path to the project's `database.config.js` file. This can be left in the project, or completely overwritten by ENV variables. Refer to the generated file for ENV variable naming conventions.
 
+This configuration is used to specify connection settings for the database. Read more [[here|Divblox Folder Structure]]
+
 ### Database Case Implementation
 
 The case with which to synchronize the database. Supported options are `snakecase|camelcase|pascalcase`
