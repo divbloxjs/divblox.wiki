@@ -8,6 +8,30 @@ If a valid dxApiKey is provided - will retrieve the project's core data model an
 
 Divblox uses the `mysql2` nodeJS adapter to synchronise an underlying MYSQL database. Currently - ONLY MYSQL databases are supported.
 
+|   Supported Types  |
+| --- |
+|   CHAR  |
+|   VARCHAR  |
+|   TEXT  |
+|   MEDIUMTEXT  |
+|   LONGTEXT  |
+|   ENUM  |
+|   SET  |
+|   TINYINT  |
+|   MEDIUMINT  |
+|   DECIMAL  |
+|   FLOAT  |
+|   INT  |
+|   SMALLINT  |
+|   BIGINT  |
+|   DOUBLE  |
+|   DATE  |
+|   DATETIME  |
+|   TIMESTAMP  |
+|   YEAR  |
+|   TIME  |
+|   JSON  |
+
 It converts the visual data model created in Divblox.app:
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/9c6b6e8e-9fbc-4fbe-b904-f72a15efe82c)
 
