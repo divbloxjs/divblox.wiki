@@ -1,12 +1,16 @@
+The Divblox Sync operation synchronizes the provided data model with a configured database. This alters the configured database by:
+- Ensuring tables for every data model entity are present
+- Ensuring table structures match entity definitions
+
+> [!CAUTION] 
+> This process is destructive when removing or renaming existing entities/attributes.
+
 **Usage**: `npx divblox -s` or `npx divblox --sync`
 
-Synchronizes the provided data model with a given database server.
+If a valid dxApiKey is provided within the [[Divblox configuration|Divblox Configuration]] (`dx.config.js`), Divblox will retrieve the project's core data model from the Divblox web environment before proceeding with synchronization.
 
-If a valid dxApiKey is provided - will retrieve the project's core data model and synchronize that.
-- Can provide a `accept-all` flag to accept all user prompts.
-- Can provide a `skip-pull` flag to NOT pull latest data model from divblox.app (even if dxApiKey exists)
+`npx divblox -s accept-all` will accept all user prompts automatically.
+`npx divblox -s skip-pull` will NOT pull the core data model from Divblox web environment before syncing.
 
-Divblox uses the `mysql2` nodeJS adapter to synchronise an underlying MYSQL database. Currently - ONLY MYSQL databases are supported.
-
-
-And finally synchronises the database
+> [!NOTE]
+> Divblox currently only supports MYSQL databases.
