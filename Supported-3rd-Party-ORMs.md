@@ -1,9 +1,14 @@
-Divblox can automatically introspect your database and generate the necessary ORM classes for you. 
+The core Divblox functionality focuses only on aligning a provided data model with an underlying database. However, database interaction is provided for by 3rd party ORMs.
 
-This functionality is currently only available for prismaORM (Used by default).
+When a 3rd party ORM is defined in the [[Divblox configuration|Divblox Configuration]], Divblox will automatically configure the provided ORM to be available in the project. 
 
-Upon successful generation - You should see the following in your project root:
+Divblox currently supports the following ORMs: 
+- [[Prisma|prisma.io]] (Default)
+
+Below is an example of how a project's root folder looks when using Prisma:
 
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/35255841-c31c-4232-a14b-72c18606fc99)
 
-IN the `schema.prisma` file is where all the models are generated. If using VS Code, you can download their [first-party plugin](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma) for integration with their file type.
+The [[Divblox sync function|Divblox Sync]] automatically runs all the necessary Prisma setup, resulting in a `schema.prisma` file containing all the available models. 
+
+If using VS Code, Prisma provides a first-party plugin that handles auto-completion, formatting and types which is available [here](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma).
