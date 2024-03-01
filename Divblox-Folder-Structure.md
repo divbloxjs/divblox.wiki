@@ -23,7 +23,7 @@ export default {
 };
 ```
 
-The data model will be empty upon initial load - and should be built using Divblox [Data Design](https://web.divblox.app/#/data-design)
+The `datamodel.json` file will be empty upon initial load - and should be created using the [Data Modeller](https://web.divblox.app/#/data-design) on the Divblox web environment.
 
 ### Templates folder
 
