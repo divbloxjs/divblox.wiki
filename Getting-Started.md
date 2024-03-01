@@ -11,7 +11,7 @@ To get started, A [nodeJS](https://nodejs.org/) project with a valid `package.js
 
 `npx divblox -i` or `npx divblox --init`
 
-Initializes your project with the default Divblox folders and files.
+Initializes your project with the default Divblox folders and files. [[Read more.|Divblox Folder Structure]]
 
 ## Divblox Sync
 
