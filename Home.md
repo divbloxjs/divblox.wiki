@@ -1,6 +1,6 @@
 # Introduction
 
-This repository consists of a set of command line interface (CLI) tools to seamlessly integrate divblox.app functionality into your project code base. 
+This repository consists of a set of command line interface (CLI) tools to seamlessly integrate [(Divblox)](web.divblox.app) divblox.app functionality into your project code base. 
 
 ### The current set of functionality includes: 
 * [[Pushing and pulling|Push & Pull Data Model]] a data model from divblox.app
