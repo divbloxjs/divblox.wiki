@@ -19,7 +19,7 @@ export default {
 
 This is obtained from a project registered on the [Divblox](https://web.divblox.app/) web environment.
 
-The API key have the following permissions:
+The API key can have the following permissions:
 * Push Data Model
 * Pull Data Model
 
