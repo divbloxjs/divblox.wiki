@@ -1,4 +1,4 @@
-Divblox is a command line interface (CLI) for nodeJS that seamlessly integrates [Divblox](web.divblox.app) (divblox.app) functionality into your project code base. 
+Divblox is a command line interface (CLI) for nodeJS that seamlessly integrates [Divblox](https://web.divblox.app) (divblox.app) functionality into your project code base. 
 
 ### Divblox currently supports:
 * [[Integrating Divblox Data Models|Divblox Data Models]] into your local development environment
