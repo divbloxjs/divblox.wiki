@@ -1,4 +1,6 @@
-Divblox allows you to create data models that visually represent the data structure of your project. These data models typically serve as the starting point for most data-driven software projects. The Divblox CLI enables the developer to interact with these data models in their local development environment.
+Divblox facilitates the creation of data models that visually represent the data structure of a project. These data models typically serve as the starting point for most data-driven software projects. The Divblox CLI enables the developer to interact with these data models in their local development environment.
+
+Data models are created and managed by using the <a href="https://web.divblox.app" target="_blank">Divblox web environment</a>, divblox.app. See a quick getting started guide for divblox.app here.
 
 To access data model functionality through the Divblox CLI, run the following: `npx divblox --datamodel` or `npx divblox -dm`.
 
