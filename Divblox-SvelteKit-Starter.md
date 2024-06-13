@@ -10,4 +10,10 @@ It provides solutions for:
   - password reset
   - profile
 
+1. Fork the repository (link)
+2. npm install 
+
+The project comes preconfigured with an dxApi key which allows you to pull the core Divblox data model.
+
+You should at your earlier convenience create your own Divblox project, create a dxApi key that gives access to your Divblox data model and update it in your starter project.
 
