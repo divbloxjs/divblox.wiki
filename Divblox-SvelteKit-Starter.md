@@ -12,19 +12,21 @@ This starter project provides for:
   - Password Reset
   - Profile
 
-1. Fork the repository (link)
+## Getting started
+
+1. Download or fork the starter project [here](https://github.com/divbloxjs/dx-sveltekit-starter)
 2. run `npm install`
-3. Configure Divblox API key
-4. Insert all relevant environment variables
-5. Spin up or connect to a local database
+3. Configure a Divblox API key [Read more](https://github.com/divbloxjs/divblox/wiki/Divblox-Configuration#divblox-api-key)
+4. Insert all relevant environment variables (More information below)
+5. Spin up or connect to a local database (More information below)
 
-The project comes preconfigured with an dxApi key which allows you to pull the core Divblox data model. You can use this to get started, but should create your own Divblox project as soon as possible, create a dxApi key that gives access to your Divblox data model and update it in your starter project.
+The project comes preconfigured with an dxApi key which allows you to pull the core [Divblox data model](https://github.com/divbloxjs/divblox/wiki/Divblox-Data-Models). You can use this key to get started, but you should create your own Divblox project as soon as possible to create a new dxApi key.
 
-There is an example `.example.env` file in the root of your project - which has every environment variable you will need given. Update them with your own details.
+There is an example env file in the root of your project (`.example.env`) - which has all the required environment variables. Create an .env file in the root of your project and configure these variables accordingly.
 
-The starter comes with a `docker-compose.yml` file that you can use for a local database. If you choose to not use this, just remember to update the database connection details in `divblox/configs/database.config.js` accordingly.
+The starter comes with a `docker-compose.yml` file in the divblox folder that you can use for a local database. Simply run docker compose up to get a MySQL database server that is already configured to match your project configuration. If you choose to not use this, just remember to update the database connection details in `divblox/configs/database.config.js` accordingly.
 
-Finally, you can run `npm run seedUsers` to add the 'User' and 'Admin' user roles, with 'user@example.com' and 'admin@example.com' accounts with default passwords 'password' 
+Finally, you can run `npm run seedUsers` to add the 'User' and 'Admin' user roles, with 'user@example.com' and 'admin@example.com' accounts with default passwords 'password'.
 
 
 
