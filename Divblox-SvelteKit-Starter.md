@@ -1,16 +1,18 @@
 This starter kit aims to simplify the developer experience when using Divblox and SvelteKit. 
 
 It provides solutions for:
-- database integration
-- data modelling
-- authentication
+- [Database Integration](https://github.com/divbloxjs/divblox/wiki/Divblox-Sync)
+- [Data Modelling](https://github.com/divbloxjs/divblox/wiki/Divblox-Data-Models)
+- Basic Authentication using sessions and user roles
 - Starter pages for:
-  - registration
-  - login
-  - password reset
-  - profile
+  - Registration
+  - Login
+  - Password Reset
+  - Profile
 
-Prerequisite understanding of what Divblox offers is essential. You can see what the web platform offers [here](https://github.com/divbloxjs/divblox/wiki/Divblox-web-environment)
+Prerequisite understanding of what Divblox offers is essential. You can see what the web platform offers [here](https://github.com/divbloxjs/divblox/wiki/Divblox-web-environment).
+
+
 
 1. Fork the repository (link)
 2. npm install 
