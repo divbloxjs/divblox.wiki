@@ -2,7 +2,7 @@ This starter kit aims to simplify the developer experience when using Divblox an
 
 Prerequisite understanding of what Divblox offers is essential. You can see what the web platform offers [here](https://github.com/divbloxjs/divblox/wiki/Divblox-web-environment). 
 
-It provides solutions for:
+This starter project provides for:
 - [Database Integration](https://github.com/divbloxjs/divblox/wiki/Divblox-Sync)
 - [Data Modelling](https://github.com/divbloxjs/divblox/wiki/Divblox-Data-Models)
 - Basic Authentication using sessions and user roles
