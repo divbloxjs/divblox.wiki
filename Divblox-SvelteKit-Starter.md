@@ -24,6 +24,8 @@ There is an example `.example.env` file in the root of your project - which has 
 
 The starter comes with a `docker-compose.yml` file that you can use for a local database. If you choose to not use this, just remember to update the database connection details in `divblox/configs/database.config.js` accordingly.
 
+Finally, you can run `npm run seedUsers` to add the 'User' and 'Admin' user roles, with 'user@example.com' and 'admin@example.com' accounts with default passwords 'password' 
+
 
 
 
