@@ -20,6 +20,8 @@ It provides solutions for:
 
 The project comes preconfigured with an dxApi key which allows you to pull the core Divblox data model. You can use this to get started, but should create your own Divblox project as soon as possible, create a dxApi key that gives access to your Divblox data model and update it in your starter project.
 
+There is an example `.example.env` file in the root of your project - which has every environment variable you will need given. Update them with your own details.
+
 The starter comes with a `docker-compose.yml` file that you can use for a local database. If you choose to not use this, just remember to update the database connection details in `divblox/configs/database.config.js` accordingly.
 
 
