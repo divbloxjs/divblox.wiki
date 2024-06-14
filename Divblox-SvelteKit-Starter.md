@@ -1,4 +1,4 @@
-This starter kit aims to simplify the developer experience when using Divblox and SvelteKit. 
+This starter project aims to simplify the developer experience when using Divblox and SvelteKit. It is basically SvelteKit, with batteries included.
 
 Prerequisite understanding of what Divblox offers is essential. You can see what the web platform offers [here](https://github.com/divbloxjs/divblox/wiki/Divblox-web-environment). 
 
