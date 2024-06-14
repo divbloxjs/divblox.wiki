@@ -16,9 +16,10 @@ This starter project provides for:
 1. Download or fork the starter project [here](https://github.com/divbloxjs/dx-sveltekit-starter)
 2. run `npm install`
 3. Configure a Divblox API key [Read more](https://github.com/divbloxjs/divblox/wiki/Divblox-Configuration#divblox-api-key)
-4. Insert all relevant environment variables (More information below)
-5. Spin up or connect to a local database (More information below)
-6. run `npm run dev` to start your development server
+4. Spin up or connect to a local database (More information below)
+5. run `npx divblox -s` to synchronise your data model with your database
+6. Insert all relevant environment variables (More information below)
+7. run `npm run dev` to start your development server
 
 The project comes preconfigured with a dxApi key which allows you to pull the core [Divblox data model](https://github.com/divbloxjs/divblox/wiki/Divblox-Data-Models). You can use this key to get started, but you should create your own Divblox project as soon as possible to create a new dxApi key.
 
