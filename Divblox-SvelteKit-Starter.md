@@ -10,6 +10,8 @@ It provides solutions for:
   - password reset
   - profile
 
+Prerequisite understanding of what Divblox offers is essential. You can see what the web platform offers [here](https://github.com/divbloxjs/divblox/wiki/Divblox-web-environment)
+
 1. Fork the repository (link)
 2. npm install 
 
