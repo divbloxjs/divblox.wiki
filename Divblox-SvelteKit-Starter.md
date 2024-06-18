@@ -20,7 +20,7 @@ This starter project provides for:
 5. run `npx divblox -s` to synchronise your data model with your database
 6. Insert all relevant environment variables (More information below)
 7. run `npm run dev` to start your development server
-8. run `npm run seedUsers (More information below)
+8. run `npm run seedUsers` (More information below)
 
 The project comes preconfigured with a dxApi key which allows you to pull the core [Divblox data model](https://github.com/divbloxjs/divblox/wiki/Divblox-Data-Models). You can use this key to get started, but you should create your own Divblox project as soon as possible to create a new dxApi key.
 
