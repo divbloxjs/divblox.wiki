@@ -3,13 +3,14 @@ This starter project aims to simplify the developer experience when using Divblo
 A basic understanding of what Divblox offers is essential. Read the Divblox documentation [here](https://github.com/divbloxjs/divblox/wiki). 
 
 This starter project provides for:
-- [Data Modelling](https://github.com/divbloxjs/divblox/wiki/Divblox-Data-Models) and [Database Integration](https://github.com/divbloxjs/divblox/wiki/Divblox-Sync) via the Divblox CLI
+- [Data Modelling](https://github.com/divbloxjs/divblox/wiki/Divblox-Data-Models), [Database Integration](https://github.com/divbloxjs/divblox/wiki/Divblox-Sync) and [ORM](https://github.com/divbloxjs/divblox/wiki/3rd-Party-ORMs) via the Divblox CLI
 - Basic Authentication using sessions and user roles
 - Starter pages for:
   - Registration
   - Login
   - Password Reset
   - Profile
+- Generation of CRUD functionality and pages based on the provided Data model
 
 ## 1. Getting started
 
