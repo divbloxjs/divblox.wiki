@@ -33,8 +33,8 @@ There is a file in the root of your project called `.example.env`. This file con
 ### 3.3 Seeding the database
 Lastly, before starting your development server for the first time, run `npm run seedUsers` to add the 'User' and 'Admin' user roles, with 'user@example.com' and 'admin@example.com' accounts with default passwords 'password'. User roles are required in the database for registration to work.
 
-## 4. Start the development server
-run `npm run dev`
+## 4. Development
+run `npm run dev` to start the SvelteKit development server. [SvelteKit Docs](https://kit.svelte.dev/)
 
 ## 5. Deployment
 The project comes with a Dockerfile that will build the project using SvelteKit's node adaptor. If you have specific deployment requirements, simply refer to [SvelteKit's documentation relating to deployment](https://kit.svelte.dev/docs/building-your-app)
