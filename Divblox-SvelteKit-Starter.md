@@ -24,7 +24,7 @@ This starter project provides for:
 
 The project comes preconfigured with a dxApi key which allows you to pull the core [Divblox data model](https://github.com/divbloxjs/divblox/wiki/Divblox-Data-Models). You can use this key to get started, but you should create your own Divblox project as soon as possible to create a new dxApi key.
 
-There is an example `.env` file in the root of your project (`.example.env`) which has all the required environment variables. Create a file named `.env` in the root of your project and configure these variables accordingly.
+There is an example `.env` file in the root of your project called `.example.env`. This file contains an example of all the required environment variables. Create a file named `.env` in the root of your project and configure these variables accordingly in there.
 
 The starter comes with a `docker-compose.yml` file in the divblox folder that you can use for a local database. Simply run `docker compose up` to get a MySQL database server that is already configured to match your project configuration. If you choose not to use this, just remember to update the database connection details in `divblox/configs/database.config.js` accordingly.
 
