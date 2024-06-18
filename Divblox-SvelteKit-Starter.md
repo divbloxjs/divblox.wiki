@@ -30,6 +30,8 @@ The starter comes with a `docker-compose.yml` file in the divblox folder that yo
 
 Finally, run `npm run seedUsers` to add the 'User' and 'Admin' user roles, with 'user@example.com' and 'admin@example.com' accounts with default passwords 'password'. User roles are required in the database for registration to work.
 
+For deployment, the project comes with a Dockerfile that will build the project using SvelteKit's node adaptor. If you have specific deployment requirements, simply refer to [SvelteKit's documentation relating to deployment](https://kit.svelte.dev/docs/building-your-app)
+
 
 
 
