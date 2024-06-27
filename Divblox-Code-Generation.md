@@ -1,6 +1,6 @@
 The Divblox CLI provides you with a robust templating system to allow you to generate fully functional CRUD components, with relevant routes from your data model with a single CLI command.
 
-## Generated Code
+# Introduction
 
 Upon initiating Divblox in your project (or alternatively, if you start with our dx-sveltekit-starter) You will have a folder full of templates which are used to generate your data model CRUD.
 
@@ -42,13 +42,33 @@ The possible types catered for are:
 
 - text (basic text input)
 - textarea (textarea input for longer format text)
+- checkbox (checkbox input)
 - number (Numeric input)
 - select (select input with dynamic data)
 - select-enum (select input with static data)
 
 The `displayName` is the human-readable version of the attribute name which will be used as a label.
-The `placeholder` is the placeholder for the input
+
+The `placeholder` is the placeholder for the input.
+
 The provided 'default` value will be pre-populated into the input upon the component loading.
+
+# Basic Usage
+
+To generate CRUD for an entity, just run `npx divblox -g 'yourEntityName'`. Upon completion, you should see some files appear in your project. Following along with the default pathing configuration you should see:
+
+A folder in `src/lib/components` called `data-model`. 
+
+![image](https://github.com/divbloxjs/divblox/assets/60684710/fa4aca25-56cf-444a-8538-7ebf489c3a0f)
+
+This folder will contain generic helper functions and partial components, as well as a folder per entity housing that entity's CRUD components and logic.
+
+
+You will also have a new folder named `your-entity-name` in the `/routes/(web)` folder. 
+
+![image](https://github.com/divbloxjs/divblox/assets/60684710/dded1b7c-5bd0-40ce-a241-57138b45deec)
+
+
 
 
 
