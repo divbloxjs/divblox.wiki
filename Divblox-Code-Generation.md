@@ -23,7 +23,34 @@ Divblox provides code-generation for the followingUI implementations:
 
 The preferred option is shadcn, as it comes with most of the components you would need to further your project.
 
-You also have the ability to configure the location of where generated components should be created. This is split between routes and components. You can also add an alias, for cleaner looking paths. (Note: this alias must be declared in your `svelte.config.js` file)
+You also have the ability to configure the location of where generated components should be created. This is split between routes and components. You can also add an alias, for cleaner looking paths. (Note: this alias must be declared in your `svelte.config.js` file).
+
+The `datamodel-ui.config.js` is basically the 'frontend version' of your datamodel.json schema. It regenerates all the needed entities and attributes when `npx divblox -s` is run (syncronising your database). Once generated, you can edit the configuration to render attributes with whatever inputs you like. 
+
+Below is an example:
+
+```js
+"firstName": {
+	"type": "text",
+	"displayName": "First name",
+	"placeholder": "firstName",
+	"default": ""
+},
+```
+
+The possible types catered for are: 
+
+- text (basic text input)
+- textarea (textarea input for longer format text)
+- number (Numeric input)
+- select (select input with dynamic data)
+- select-enum (select input with static data)
+
+The `displayName` is the human-readable version of the attribute name which will be used as a label.
+The `placeholder` is the placeholder for the input
+The provided 'default` value will be pre-populated into the input upon the component loading.
+
+
 
 
 
