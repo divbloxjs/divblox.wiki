@@ -68,7 +68,11 @@ You will also have a new folder named `your-entity-name` in the `/routes/(web)` 
 
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/dded1b7c-5bd0-40ce-a241-57138b45deec)
 
-
+The available routes are:
+- /your-entity-name (Returns a list of rows for the entity)
+- /your-entity-name/[id]
+    - `GET`: Returns a specific record if id matches
+    - `POST`: performs a create action if the [id] parameter is keyed as `new`, or an update if the key is a valid ID
 
 
 
