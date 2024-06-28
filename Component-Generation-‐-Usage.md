@@ -8,12 +8,9 @@ A folder in `src/lib/components` called `data-model` shown below. This folder wi
 
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/fa4aca25-56cf-444a-8538-7ebf489c3a0f)
 
-You will also have a new folder named `your-entity-name` in the `/routes/(web)` folder with generated routes for:
-- /your-entity-name (A data table-based overview)
-- /your-entity-name/[id]
-    - A component for creating, updating and deleting a single entity instance
+You will also have a new folder named `your-entity-name` in the `/routes/(web)` folder which is where you will access this generated funtionality.
 
-![image](https://github.com/divbloxjs/divblox/assets/60684710/dded1b7c-5bd0-40ce-a241-57138b45deec)
+<img width="393" alt="image" src="https://github.com/divbloxjs/divblox/assets/60684710/b312d188-31e6-4d19-b724-f16dd0fb872b">
 
 # Data model components
 
@@ -64,17 +61,9 @@ There are also partial components in the `data-series` subfolder which provide g
 
 # Routes
 
+Divblox generates the following routes (for the entity `userSession` in this example):
+
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/e63052a4-2fcd-4b63-8586-df2298d33c63)
 
-For each entity you generate CRUD for, you will also have two routes created.
-
-- `/entity-name` (Overview route that renders the data list/table)
-- `/entity-name/[id] (Instance specific route that handles creating/updating/deleting
-
-### Overview route
-
-
-
-
-
-
+- `/user-session`: Overview route that renders the data list/table
+- `/user-session/[id]`: Instance specific route that handles creating/updating/deleting
