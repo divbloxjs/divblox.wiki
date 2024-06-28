@@ -10,31 +10,35 @@ You can read more about how to modify these templates to suite your needs [[here
 
 # Configuration
 
-In the file `dx.config.js`, you have an object of properties which allows you to customise the generation process.
+In the file `dx.config.js`, you have an object of properties which allows you to customise the generation process (Highlighted below).
 
-<img width="1225" alt="image" src="https://github.com/divbloxjs/divblox/assets/60684710/3529a406-5cd7-4ce3-be84-99bf08ce8750">
+<img width="1201" alt="image" src="https://github.com/divbloxjs/divblox/assets/60684710/b4b90af7-c998-4ec9-8004-59b8d9630a2a">
 
-Divblox provides code-generation for the followingUI implementations:
+Divblox provides code-generation for the following UI implementations (defined by the `uiImplementation` property):
 
 - 'none' (Barebones HTML and CSS, with no UI framework)
 - 'tailwindcss' (Barebones HTML but using vanilla tailwindCSS for styling)
 - 'shadcn' (tailwindCSS, with shadcn being used as a UI component library on top of it)
 
-The preferred option is shadcn, as it comes with most of the components you would need to further your project.
+The preferred option is `shadcn`, as it comes with a variety of the components you would need to build your project.
+
+The property `dataModelUiConfigPath` refers to the file `datamodel-ui.config.js`. This is basically the 'frontend' version of your `datamodel.json` schema and is used to define how attributes are rendered.
+
+It regenerates all the needed entities and attributes when `npx divblox -s` is run (Refer to [[synchronising your database|Divblox Sync]]). Once generated, you can edit the configuration to render attributes with whatever inputs you like.
 
 You also have the ability to configure the location of where generated components should be created. This is split between routes and components. You can also add an alias, for cleaner looking paths. (Note: this alias must be declared in your `svelte.config.js` file).
 
-The `datamodel-ui.config.js` is basically the 'frontend version' of your datamodel.json schema. It regenerates all the needed entities and attributes when `npx divblox -s` is run (syncronising your database). Once generated, you can edit the configuration to render attributes with whatever inputs you like. 
-
-Below is an example:
+Below is an example of:
 
 ```js
-"firstName": {
-	"type": "text",
-	"displayName": "First name",
-	"placeholder": "firstName",
-	"default": ""
-},
+{entityName:
+    "attributeName": {
+	    "type": "text",
+	    "displayName": "First name",
+	    "placeholder": "Type your name here...",
+	    "default": ""
+    }
+}
 ```
 
 The possible types catered for are: 
