@@ -7,3 +7,4 @@
 - [[Divblox Folder Structure]]
 - [[Divblox SvelteKit Starter]]
 - [[Divblox Component Generation]]
+    - [[Divblox Component Generation]]
