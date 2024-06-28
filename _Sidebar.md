@@ -8,4 +8,4 @@
 - [[Divblox SvelteKit Starter]]
 - [[Divblox Component Generation]]
     - [[Template based Code Generation]]
-    - [[Usage]]
+    - [[Component Generation - Usage]]
