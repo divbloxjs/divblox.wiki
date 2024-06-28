@@ -137,6 +137,12 @@ You also have the components:
 - form-create
 - form-update
 
+There are also partial components in the data-series folder which provide granular control over your data-series (data-series refers to both data tables and data lists). 
+
+- data-table.config.js (Configuration file for you data table which allows you to customise which attributes in what order with what title get rendered.)
+- data-table-row.svelte (Customisable row component used by the data table)
+- data-table-cell.svelte (Customisable cell component allowing you to format each cell based on it's type, or any other custom logic)
+- data-list-row.svelte (Customisable row component used by the data list)
 
 
 
