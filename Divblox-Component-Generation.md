@@ -14,7 +14,10 @@ In the file `dx.config.js`, you have an object of properties which allows you to
 
 <img width="1201" alt="image" src="https://github.com/divbloxjs/divblox/assets/60684710/b4b90af7-c998-4ec9-8004-59b8d9630a2a">
 
-Divblox provides code-generation for the following UI implementations (defined by the `uiImplementation` property):
+
+### uiImplementation
+
+Divblox provides code-generation for the following UI implementations:
 
 - 'none' (Barebones HTML and CSS, with no UI framework)
 - 'tailwindcss' (Barebones HTML but using vanilla tailwindCSS for styling)
@@ -22,11 +25,11 @@ Divblox provides code-generation for the following UI implementations (defined b
 
 The preferred option is `shadcn`, as it comes with a variety of the components you would need to build your project.
 
-The property `dataModelUiConfigPath` refers to the file `datamodel-ui.config.js`. This is basically the 'frontend' version of your `datamodel.json` schema and is used to define how attributes are rendered.
+### dataModelUiConfigPath
+
+This property refers to the file `datamodel-ui.config.js`. This is basically the 'frontend' version of your `datamodel.json` schema and is used to define how attributes are rendered.
 
 It regenerates all the needed entities and attributes when `npx divblox -s` is run (Refer to [[synchronising your database|Divblox Sync]]). Once generated, you can edit the configuration to render attributes with whatever inputs you like.
-
-You also have the ability to configure the location of where generated components should be created. This is split between routes and components. You can also add an alias, for cleaner looking paths. (Note: this alias must be declared in your `svelte.config.js` file).
 
 Below is an example of:
 
@@ -55,6 +58,10 @@ The `displayName` is the human-readable version of the attribute name which will
 The `placeholder` is the placeholder for the input.
 
 The provided 'default` value will be pre-populated into the input upon the component loading.
+
+### componentsPath & routesPath
+
+You also have the ability to configure the location of where generated components should be created. This is split between routes and components. You can also add an alias, for cleaner looking paths. (Note: this alias must be declared in your `svelte.config.js` file).
 
 # Basic Usage
 
