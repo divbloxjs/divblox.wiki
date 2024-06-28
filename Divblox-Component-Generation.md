@@ -65,7 +65,7 @@ You also have the ability to configure the location of where generated component
 
 # Usage
 
-More information about how to use component generation can be found [[here|Usage]]
+More information about how to use component generation can be found [[here|https://github.com/divbloxjs/divblox/wiki/Component-Generation-%E2%80%90-Usage]]
 
 
 
