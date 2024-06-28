@@ -1,14 +1,18 @@
-The Divblox CLI provides you with a robust templating system to allow you to generate fully functional CRUD components, with relevant routes from your data model with a single CLI command.
-
 # Introduction
 
-Upon initiating Divblox in your project (or alternatively, if you start with our dx-sveltekit-starter) You will have a folder full of templates which are used to generate your data model CRUD.
+The Divblox CLI provides a robust templating system to allow you to generate fully functional CRUD (Create/Read/Update/Delete) components. It also handles generation of the relevant routes needed to access this CRUD functionality.
 
-You can read further about how to modify the templates to suite your needs [here](Template‐based Code Generation).
+Code generation is done by running the following command: `npx divblox -g entityName` (Replace entityName with the specific entity name you are generating for).
 
-In the file `dx.config.js`, you have an object of properties which allow you to customise the generation process.
+After initiating Divblox in your project (or alternatively, if you start with [dx-sveltekit-starter](https://github.com/divbloxjs/dx-sveltekit-starter)), you will have a folder of templates which are used to generate your data model CRUD.
 
-![image](https://github.com/divbloxjs/divblox/assets/60684710/c94e5880-104c-45b0-8a48-11dc1db55ab7)
+You can read more about how to modify these templates to suite your needs [[here|Template‐based Code Generation]].
+
+# Configuration
+
+In the file `dx.config.js`, you have an object of properties which allows you to customise the generation process.
+
+<img width="1225" alt="image" src="https://github.com/divbloxjs/divblox/assets/60684710/3529a406-5cd7-4ce3-be84-99bf08ce8750">
 
 Divblox provides code-generation for the followingUI implementations:
 
