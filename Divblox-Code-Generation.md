@@ -15,17 +15,17 @@ These templates are there for you to be able to customise how your CRUD componen
 
 The necessary tokens used are listed below:
 
-- __entityName__ : The entity name in camelCase
-- __entityNamePascalCase__ : The entity name in PascalCase
-- __entityNameKebabCase__ : The entity name in kebab-case
-- __entityNameSqlCase__ : Either 'snake_case', 'camelCase' or 'PascalCase' based on your dx configuration
-- __dataModelComponentsPathAlias__ : The aliased path for data model components configured in dx.config.js
-- __uiComponentsPathAlias__ : The aliased path for UI components configured in dx.config.js
+- `__entityName__` : The entity name in camelCase
+- `__entityNamePascalCase__` : The entity name in PascalCase
+- `__entityNameKebabCase__` : The entity name in kebab-case
+- `__entityNameSqlCase__` : Either 'snake_case', 'camelCase' or 'PascalCase' based on your dx configuration
+- `__dataModelComponentsPathAlias__` : The aliased path for data model components configured in dx.config.js
+- `__uiComponentsPathAlias__` : The aliased path for UI components configured in dx.config.js
 
-There are a also tokens which deal with constructing helper functions to return associated entity data: 
+There are also tokens which deal with constructing helper functions to return associated entity data: 
 
-- __associatedEntitiesAssignment__
-- __getAssociatedEntityArrayFunctionDeclarations__
+- `__associatedEntitiesAssignment__`
+- `__getAssociatedEntityArrayFunctionDeclarations__`
 
 Associated entities are entities which have a relationship (FK to) the entity in question.
 
@@ -71,7 +71,7 @@ The possible types catered for are:
 - textarea (textarea input for longer format text)
 - checkbox (checkbox input)
 - number (Numeric input)
-- select (select input with dynamic data)
+- select (select input with dynamic data - used for relationship dropdowns)
 - select-enum (select input with static data)
 
 The `displayName` is the human-readable version of the attribute name which will be used as a label.
@@ -82,7 +82,7 @@ The provided 'default` value will be pre-populated into the input upon the compo
 
 # Basic Usage
 
-To generate CRUD for an entity, just run `npx divblox -g 'yourEntityName'`. Upon completion, you should see some files appear in your project. Following along with the default pathing configuration you should see:
+To generate CRUD for an entity, just run `npx divblox -g 'yourEntityName'`. Upon completion, you should see some files appear in your project. Following along with the default pathing configuration, you should see:
 
 A folder in `src/lib/components` called `data-model`. 
 
@@ -98,8 +98,46 @@ You will also have a new folder named `your-entity-name` in the `/routes/(web)` 
 The available routes are:
 - /your-entity-name (Returns a list of rows for the entity)
 - /your-entity-name/[id]
-    - `GET`: Returns a specific record if id matches
-    - `POST`: performs a create action if the [id] parameter is keyed as `new`, or an update if the key is a valid ID
+    - Configured actions for creating, updating and deleting an entity instance
+
+
+## Data model components
+
+Every entity will have the following files generated as reusable components:
+
+![image](https://github.com/divbloxjs/divblox/assets/60684710/870c0f79-7b72-4744-993b-5d60148c6962)
+
+### Schema 
+
+![image](https://github.com/divbloxjs/divblox/assets/60684710/548b53f5-cde4-4067-99ec-a6b0f542a159)
+
+This file defines your [zod](https://zod.dev/) schemas for the entity instance. By default you have the same schema generated for both create and update forms. You can customise the included attributes and their validation accordingly.
+
+### Server
+
+![image](https://github.com/divbloxjs/divblox/assets/60684710/9b9851a9-b9ca-4fef-9d9a-2385a446d926)
+
+This file contains all of the logic required to perform CRUD operations on the entity:
+
+- loading many instances of data
+- loading a single instance
+- creating a new instance
+- updating an existing instance
+- deleting an instance
+
+When loading a single instance of the entity you also have to option to retrieve a list of related entities as well (Think populating dropdowns for relationships)
+
+### CRUD UI components
+
+You also have the components:
+
+- crud (Wrapper that handles switching between list and table views)
+- data-list (Mobile-friendly data list)
+- data-table (Desktop data table with search, filter and sort functionality)
+- form-create
+- form-update
+
+
 
 
 
