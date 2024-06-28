@@ -37,6 +37,12 @@ Lastly, before starting your development server for the first time, run `npm run
 ## 4. Development
 run `npm run dev` to start the SvelteKit development server. [SvelteKit Docs](https://kit.svelte.dev/)
 
+A typical Divblox development workflow would include:
+1. Update your [[data model|Divblox Data Models]]
+2. [[Synchronise| Divblox Sync]] your data model with your database
+3. [[Generate|Divblox Component Generation]] CRUD components
+4. Modify the CRUD components and build custom functionality
+
 ## 5. Deployment
 The project comes with a Dockerfile that will build the project using SvelteKit's node adaptor. If you have specific deployment requirements, simply refer to [SvelteKit's documentation relating to deployment](https://kit.svelte.dev/docs/building-your-app)
 
