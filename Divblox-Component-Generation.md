@@ -6,7 +6,7 @@ Code generation is done by running the following command: `npx divblox -g entity
 
 After initiating Divblox in your project (or alternatively, if you start with [dx-sveltekit-starter](https://github.com/divbloxjs/dx-sveltekit-starter)), you will have a folder of templates which are used to generate your data model CRUD.
 
-You can read more about how to modify these templates to suite your needs [[here|Template‐based Code Generation]].
+You can read more about how to modify these templates to suite your needs [[here|Template based Code Generation]].
 
 # Configuration
 
