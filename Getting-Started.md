@@ -19,6 +19,12 @@ Initializes your project with the default Divblox folders and files. [[Read more
 
 Synchronizes the provided data model with a configured database. [[Read More.|Divblox Sync]]
 
+## Divblox Generate
+
+`npx divblox -g` or `npx divblox --generate`
+
+Generates CRUD functionality for the provided entity [[Read More.|Divblox Component Generation]]
+
 ## Divblox Data Model
 
 `npx divblox -dm` or `npx divblox --datamodel`
