@@ -1,6 +1,8 @@
 # Introduction
 
-To generate CRUD for an entity, just run `npx divblox -g entityName`. Upon completion, you should see some files appear in your project. Following along with the default pathing configuration, you should see:
+Code generation is done by running the following command: `npx divblox -g entityName` (Replace entityName with the specific entity name you are generating for).
+
+Once executed, you should see some new files in your project. Following along with the default pathing configuration, you should see:
 
 A folder in `src/lib/components` called `data-model`. 
 
