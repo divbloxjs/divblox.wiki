@@ -11,6 +11,33 @@ This folder is split into templates for:
 - entity-specific UI and logic
 - helper functions and partial UI components used in the CRUD components
 
+These templates are there for you to be able to customise how your CRUD components are generated.
+
+The necessary tokens used are listed below:
+
+- __entityName__ : The entity name in camelCase
+- __entityNamePascalCase__ : The entity name in PascalCase
+- __entityNameKebabCase__ : The entity name in kebab-case
+- __entityNameSqlCase__ : Either 'snake_case', 'camelCase' or 'PascalCase' based on your dx configuration
+- __dataModelComponentsPathAlias__ : The aliased path for data model components configured in dx.config.js
+- __uiComponentsPathAlias__ : The aliased path for UI components configured in dx.config.js
+
+There are a also tokens which deal with constructing helper functions to return associated entity data: 
+
+- __associatedEntitiesAssignment__
+- __getAssociatedEntityArrayFunctionDeclarations__
+
+Associated entities are entities which have a relationship (FK to) the entity in question.
+
+And tokens that deal with constructing helper functions to return related entity data:
+
+- __relationshipsOptionsAssignment__
+- __getRelatedEntityOptionsFunctionDeclarations__
+
+Related entities are entities that the entity in question has a relationship (FK to) with.
+
+
+
 In the file `dx.config.js`, you have an object of properties which allow you to customise the generation process.
 
 ![image](https://github.com/divbloxjs/divblox/assets/60684710/c94e5880-104c-45b0-8a48-11dc1db55ab7)
