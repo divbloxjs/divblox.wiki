@@ -10,7 +10,7 @@ This starter project provides for:
   - Login
   - Password Reset
   - Profile
-- Generation of CRUD functionality and pages based on the provided Data model
+- [[Generation of CRUD functionality|Divblox Component Generation]] and pages based on the provided Data model
 
 ## 1. Getting started
 
