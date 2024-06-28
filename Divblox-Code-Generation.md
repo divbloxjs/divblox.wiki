@@ -145,6 +145,16 @@ There are also partial components in the data-series folder which provide granul
 - data-list-row.svelte (Customisable row component used by the data list)
 
 
+# Routes
+
+![image](https://github.com/divbloxjs/divblox/assets/60684710/e63052a4-2fcd-4b63-8586-df2298d33c63)
+
+For each entity you generate CRUD for, you will also have two routes created.
+
+- `/entity-name` (Overview route that renders the data list/table)
+- `/entity-name/[id] (Instance specific route that handles creating/updating/deleting
+
+### Overview route
 
 
 
