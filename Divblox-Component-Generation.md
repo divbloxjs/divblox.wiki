@@ -27,7 +27,7 @@ The preferred option is `shadcn`, as it comes with a variety of the components y
 
 ### dataModelUiConfigPath
 
-This property refers to the file `datamodel-ui.config.js`. This is basically the 'frontend' version of your `datamodel.json` schema and is used to define how attributes are rendered.
+This property refers to the file `datamodel-ui.config.js`. This is basically the 'frontend' version of your `datamodel.json` schema and is used to define how attributes are rendered. Read more about [[Divblox data models |Divblox Data Models]].
 
 It regenerates all the needed entities and attributes when `npx divblox -s` is run (Refer to [[synchronising your database|Divblox Sync]]). Once generated, you can edit the configuration to render attributes with whatever inputs you like.
 
