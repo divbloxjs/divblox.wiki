@@ -1,4 +1,4 @@
-The recommended way to get started is with the [[dx-sveltekit-starter | Divblox SvelteKit Starter]] starter project that already has Divblox installed and configured, along with some useful basic functionality.
+The recommended way to get started is with the starter project "[[dx-sveltekit-starter | Divblox SvelteKit Starter]]" which already has Divblox installed and configured, along with some useful basic functionality.
 
 Alternatively, if you want to start from scratch, follow the steps below:
 
