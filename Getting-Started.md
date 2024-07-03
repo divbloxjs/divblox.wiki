@@ -7,6 +7,8 @@ To get started, A [nodeJS](https://nodejs.org/) project with a valid `package.js
 
 **Usage**: `$ npx divblox --help`
 
+Alternatively, the recommended way to get started is with the [dx-sveltekit-starter](https://github.com/divbloxjs/dx-sveltekit-starter), starter project that already has Divblox installed and configured, along with some useful basic functionality.
+
 ## Divblox Init
 
 `npx divblox -i` or `npx divblox --init`
