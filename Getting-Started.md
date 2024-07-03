@@ -1,4 +1,8 @@
-To get started, A [nodeJS](https://nodejs.org/) project with a valid `package.json` file is required.
+The recommended way to get started is with the [[dx-sveltekit-starter | Divblox SvelteKit Starter]] starter project that already has Divblox installed and configured, along with some useful basic functionality.
+
+Alternatively, if you want to start from scratch, follow the steps below:
+
+A [nodeJS](https://nodejs.org/) project with a valid `package.json` file is required.
 
 > [!NOTE] 
 > Your project needs to be using ESM imports. Check that your package.json includes the property `"type": "module"`
@@ -6,8 +10,6 @@ To get started, A [nodeJS](https://nodejs.org/) project with a valid `package.js
 **Installation**: `$ npm install divblox --save-dev`
 
 **Usage**: `$ npx divblox --help`
-
-Alternatively, the recommended way to get started is with the [[dx-sveltekit-starter | Divblox SvelteKit Starter]], starter project that already has Divblox installed and configured, along with some useful basic functionality.
 
 ## Divblox Init
 
