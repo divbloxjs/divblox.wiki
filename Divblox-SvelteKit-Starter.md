@@ -31,8 +31,8 @@ run `npx divblox -s` to synchronise your data model with your database whenever 
 ### 3.2 Configuration & setup
 There is a file in the root of your project called `.example.env`. This file contains an example of all the environment variables that the project requires. Create a new file named `.env` in the root of your project and configure these variables accordingly in there before starting your development server.
 
-### 3.3 Seeding the database
-Lastly, before starting your development server for the first time, run `npm run seedUsers` to add the 'User' and 'Admin' user roles, with 'user@example.com' and 'admin@example.com' accounts with default passwords 'password'. User roles are required in the database for registration to work.
+### 3.3 Initialising the database
+Lastly, before starting your development server for the first time, run `npm run initialise` to add the 'User' and 'Admin' user roles, with 'user@example.com' and 'admin@example.com' accounts with default passwords 'password'. User roles are required in the database for registration to work. This can be changed to initialise any data you would need.
 
 ## 4. Development
 run `npm run dev` to start the SvelteKit development server. [SvelteKit Docs](https://kit.svelte.dev/)
